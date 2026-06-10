@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Helvetica', sans-serif; background: #f9f9f9; color: #333; }
+
+header { padding: 2rem; display: flex; justify-content: space-between; align-items: center; }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav a { text-decoration: none; color: #333; font-weight: bold; }
+
+.hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+
+#btn-cta { padding: 15px 30px; background: #000; color: #fff; border: none; cursor: pointer; transition: 0.3s; }
+#btn-cta:hover { background: #444; }
+
+.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 40px; }
+.item { background: #ddd; height: 300px; display: flex; align-items: center; justify-content: center; }
